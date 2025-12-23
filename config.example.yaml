@@ -1,0 +1,13 @@
+# Bing Image Creator Configuration
+# Copy this file to config.yaml and fill in your values
+
+# Bing _U cookie(s) for authentication
+# You can add multiple cookies for rotation
+cookies:
+  - "1KaIkIQCwyjq6QyVQMpunlZ2AEhrTeSskvpCykRuyP5lChIyD1_UAWlWLJ7eEaTXQ4iXdL9pCdGvX-3cVYpYJTbmX3sDhDcNhdfeAKMGmawsjzvA-Pr4dPgCcJe0ztc3jFmUtg5UqUC4qQrDH2eWxJh3uIlFkpvQagXHE1gVgPN5CK_FatmHlfz9k60VnvHyNMH9jCfAyADbkoSZrPyYlWg"
+
+# Output folder for generated images
+output_folder: "output"
+
+# Run browser in headless mode (no visible window)
+headless: true

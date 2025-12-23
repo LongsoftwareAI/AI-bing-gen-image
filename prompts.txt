@@ -1,0 +1,6 @@
+# Example prompts - one prompt per line
+# Lines starting with # are comments and will be ignored
+
+A beautiful sunset over mountains with golden light
+A cute cat sitting on a cozy armchair reading a book
+A futuristic city with flying cars and neon lights
